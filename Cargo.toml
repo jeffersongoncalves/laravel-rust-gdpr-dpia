@@ -1,0 +1,20 @@
+[package]
+name = "laravel-rust-gdpr-dpia"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "GDPR data protection impact assessments (DPIA, Art. 35) for Laravel for Rust: scored risks with LINDDUN threats, residual risk and Art. 36 prior consultation, approval, periodic review and candidates that need one"
+license = "MIT"
+repository = "https://github.com/jeffersongoncalves/laravel-rust-gdpr-dpia"
+keywords = ["laravel", "gdpr", "dpia", "dpia", "privacy"]
+
+[dependencies]
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database"] }
+laravel-rust-gdpr = { git = "https://github.com/jeffersongoncalves/laravel-rust-gdpr" }
+laravel-rust-gdpr-records = { git = "https://github.com/jeffersongoncalves/laravel-rust-gdpr-records" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[dev-dependencies]
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database-sqlite"] }
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
