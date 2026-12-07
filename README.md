@@ -2,6 +2,10 @@
 
 # Laravel Rust GDPR DPIA
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-gdpr-dpia?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-gdpr-dpia/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-gdpr-dpia/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-gdpr-dpia/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-gdpr-dpia?style=flat-square)](LICENSE.md)
+
 GDPR data protection impact assessments (Art. 35) for [Laravel for Rust](https://laravel.com/rust): describe a processing activity's necessity and proportionality, score its risks (likelihood x impact, 1 to 3, with LINDDUN threats) before and after the measures, record the DPO's advice (Art. 35(2)), approve it and review it periodically. A high residual risk means consulting the supervisory authority before processing (Art. 36(1)). `candidates()` lists the processing activities of [laravel-rust-gdpr-records](https://github.com/jeffersongoncalves/laravel-rust-gdpr-records) that likely need one: special categories (Art. 9) or criminal data (Art. 10), a case of Art. 35(3)(b) on a large scale.
 
 Rust port of [jeffersongoncalves/laravel-gdpr-dpia](https://github.com/jeffersongoncalves/laravel-gdpr-dpia).
