@@ -10,8 +10,8 @@ keywords = ["laravel", "gdpr", "dpia", "dpia", "privacy"]
 
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false, features = ["database"] }
-laravel-rust-gdpr = { git = "https://github.com/jeffersongoncalves/laravel-rust-gdpr" }
-laravel-rust-gdpr-records = { git = "https://github.com/jeffersongoncalves/laravel-rust-gdpr-records" }
+laravel-rust-gdpr = { version = "0.1", git = "https://github.com/jeffersongoncalves/laravel-rust-gdpr" }
+laravel-rust-gdpr-records = { version = "0.1", git = "https://github.com/jeffersongoncalves/laravel-rust-gdpr-records" }
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 

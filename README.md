@@ -18,9 +18,9 @@ Rust port of [jeffersongoncalves/laravel-gdpr-dpia](https://github.com/jefferson
 
 ```toml
 [dependencies]
-laravel-rust-gdpr = { git = "https://github.com/jeffersongoncalves/laravel-rust-gdpr" }
-laravel-rust-gdpr-records = { git = "https://github.com/jeffersongoncalves/laravel-rust-gdpr-records" }
-laravel-rust-gdpr-dpia = { git = "https://github.com/jeffersongoncalves/laravel-rust-gdpr-dpia" }
+laravel-rust-gdpr = "0.1"
+laravel-rust-gdpr-records = "0.1"
+laravel-rust-gdpr-dpia = "0.1"
 ```
 
 ```rust
